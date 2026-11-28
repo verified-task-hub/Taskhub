@@ -1,0 +1,6 @@
+{
+"name": "Verified Task Hub",
+"short_name": "Task Hub",
+"start_url": "/Taskhub/",
+"display": "standalone"
+}
